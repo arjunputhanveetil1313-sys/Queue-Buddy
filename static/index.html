@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f5">
+  <title>Queue Buddy • Free digital waiting list</title>
+  <meta name="description" content="Create a free QR waiting list for your business. Customers can check their turn on their phone, with no app to download.">
+  <link rel="icon" href="/static/logo.svg">
+  <link rel="preload" href="/static/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a class="brand" href="/"><img width="42" height="42" src="/static/logo.svg" alt="">Queue Buddy</a>
+    <nav id="nav" aria-label="Main"></nav>
+  </div></header>
+  <main id="app"><p class="loading">Getting the queue ready…</p></main>
+  <noscript>Enable JavaScript to use Queue Buddy.</noscript>
+  <div id="toast" role="status"></div>
+  <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+  <template id="home">
+    <section class="wrap hero">
+      <div class="copy">
+        <div class="eyebrow"><span class="dot"></span> Free digital waiting list</div>
+        <h1>Skip the line.<br>Keep your <span>spot.<svg aria-hidden="true" viewBox="0 0 210 22"><path d="M5 17Q94 -2 204 10M46 19Q136 10 182 15"/></svg></span></h1>
+        <p>A simple QR code queue for barbers, clinics and repair shops. Customers join from their phone and see their turn in real time.</p>
+        <div class="actions">
+          <a class="btn primary" href="/new">Create a queue <i data-icon="arrow"></i></a>
+          <a class="btn" href="/demo"><i data-icon="play"></i> Try live demo</a>
+        </div>
+        <div class="notes"><span><i data-icon="check"></i>No app needed</span><span><i data-icon="check"></i>No credit card</span></div>
+      </div>
+      <div class="art">
+        <svg class="scene" viewBox="0 0 580 510" fill="none" aria-hidden="true">
+          <path fill="#e3defe" d="M80 185C112 55 251 29 355 52C449 73 579 208 541 328C502 451 383 484 228 467C97 454 24 354 80 185Z"/>
+          <g fill="#181723">
+            <path d="M105 96Q109 126 136 129Q109 133 105 163Q100 134 74 129Q101 125 105 96"/>
+            <path d="M492 348Q496 368 515 373Q496 377 492 398Q488 377 468 373Q488 368 492 348"/>
+            <path d="M131 78Q133 91 145 93Q133 95 131 107Q129 95 117 93Q129 91 131 78"/>
+          </g>
+          <g stroke="#191826" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6">
+            <path d="M468 310C528 319 544 288 526 278C510 269 504 309 539 285Q562 268 535 230"/>
+            <path d="M532 248L533 228L551 236"/>
+          </g>
+        </svg>
+        <div class="phone" aria-hidden="true">
+          <div class="status">9:41 <b></b><svg viewBox="0 0 51 13" fill="currentColor"><path d="M0 11V8H3V11M4 11V6H7V11M8 11V4H11V11M12 11V2H15V11M18 5Q25 -1 32 5L25 12Z"/><rect x="35" y="3" width="14" height="8" rx="2"/><path d="M50 5V9" stroke="currentColor"/></svg></div>
+          <div class="studio"><i data-icon="cut"></i>Studio Cuts</div>
+          <div class="pass">
+            <div class="live"><span class="dot"></span> In queue</div>
+            <small>Your ticket</small><strong>#024</strong>
+            <div class="tear"></div>
+            <div class="pair"><div><b>2</b>Waiting ahead</div><div><b>15 min</b>Est. wait</div></div>
+          </div>
+          <div class="current"><span class="dot"></span>Now serving <b>#021</b></div>
+          <div class="homebar"></div>
+        </div>
+        <img class="buddy" src="/static/buddy.svg" alt="">
+        <a class="scan" href="/sample"><img src="/qr/_sample.png" alt="QR for customer demo">Scan to try</a>
+      </div>
+    </section>
+    <section class="how" id="how"><div class="wrap">
+      <h2>How it works</h2>
+      <div class="steps">
+        <article><div class="tile lilac"><i data-icon="scan"></i></div><div><h3>1. Scan the QR code</h3><p>Display your queue code at the door. Customers scan it with their camera.</p></div></article>
+        <article><div class="tile lime"><i data-icon="ticket"></i></div><div><h3>2. Join the line</h3><p>One tap gets them a ticket number. No sign-up or download required.</p></div></article>
+        <article><div class="tile peach"><i data-icon="bell"></i></div><div><h3>3. Track their turn</h3><p>Customers see how many are ahead and when it’s their turn to come in.</p></div></article>
+      </div>
+    </div></section>
+    <section class="wrap faq" id="faq">
+      <h2>Common questions</h2>
+      <div>
+        <details><summary>Is Queue Buddy free?</summary><p>Yes. The software is open source and has no subscription fee. If you host it online, your provider may charge for hosting or a domain.</p></details>
+        <details><summary>What if someone has no smartphone?</summary><p>Use Add walk-in on the staff dashboard and give them the ticket number. Call that number aloud when it’s their turn.</p></details>
+        <details><summary>Can customers leave the waiting room?</summary><p>Yes. They can check their place anywhere with access to this server. Keep the ticket page open and connected. Alerts appear on the page only.</p></details>
+        <details><summary>How do I display my QR code?</summary><p>Create a queue, then choose Show QR code on your dashboard. Print the sign or save the QR image. Use an address customers can reach on their phones.</p></details>
+      </div>
+    </section>
+    <footer><div class="wrap bar"><a class="brand" href="/"><img src="/static/logo.svg" alt="" width="32" height="32">Queue Buddy</a><a href="/login">Staff login <i data-icon="arrow"></i></a></div></footer>
+  </template>
+</body>
+</html>
